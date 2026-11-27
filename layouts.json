@@ -1,0 +1,1483 @@
+{
+  "version": 1,
+  "generated": "2026-11-27",
+  "layouts": [
+    {
+      "id": "avery-5160",
+      "code": "5160",
+      "title": "Address labels, 1\" × 2-5/8\", 30 per sheet",
+      "paper": "US Letter (8.5\" × 11\")",
+      "source": "[AVERY-PDF] U-0087-01.pdf",
+      "columns": 3,
+      "rows": 10,
+      "perSheet": 30,
+      "nativeUnit": "in",
+      "sameLayoutAs": [
+        "15509",
+        "15660",
+        "15700",
+        "15960",
+        "16460",
+        "16790",
+        "18160",
+        "18260",
+        "18660",
+        "22837",
+        "28660",
+        "38260",
+        "45160",
+        "48160",
+        "48460",
+        "48860",
+        "48960",
+        "5136",
+        "5260",
+        "55160",
+        "5520",
+        "55360",
+        "5620",
+        "5630",
+        "5660",
+        "58160",
+        "58660",
+        "5960",
+        "6240",
+        "6521",
+        "6525",
+        "6526",
+        "6585",
+        "80509",
+        "8160",
+        "8215",
+        "8250",
+        "8460",
+        "85560",
+        "8620",
+        "8660",
+        "88560",
+        "8860",
+        "8920",
+        "95520",
+        "95915",
+        "Presta 94200",
+        "Presta 97180"
+      ],
+      "inches": {
+        "page": {
+          "w": 8.5,
+          "h": 11
+        },
+        "label": {
+          "w": 2.625,
+          "h": 1,
+          "cornerRadius": 0.1
+        },
+        "margin": {
+          "top": 0.5,
+          "left": 0.188
+        },
+        "pitch": {
+          "x": 2.75,
+          "y": 1
+        }
+      },
+      "millimetres": {
+        "page": {
+          "w": 215.9,
+          "h": 279.4
+        },
+        "label": {
+          "w": 66.675,
+          "h": 25.4,
+          "cornerRadius": 2.54
+        },
+        "margin": {
+          "top": 12.7,
+          "left": 4.762
+        },
+        "pitch": {
+          "x": 69.85,
+          "y": 25.4
+        }
+      },
+      "points": {
+        "page": {
+          "w": 612,
+          "h": 792
+        },
+        "label": {
+          "w": 189,
+          "h": 72,
+          "cornerRadius": 7.2
+        },
+        "margin": {
+          "top": 36,
+          "left": 13.5
+        },
+        "pitch": {
+          "x": 198,
+          "y": 72
+        }
+      }
+    },
+    {
+      "id": "avery-5260",
+      "code": "5260",
+      "title": "Address labels, 1\" × 2-5/8\", 30 per sheet",
+      "paper": "US Letter (8.5\" × 11\")",
+      "source": "[AVERY-PDF] avery.com/templates/5260 links the same PDF (U-0087-01) as 5160",
+      "columns": 3,
+      "rows": 10,
+      "perSheet": 30,
+      "nativeUnit": "in",
+      "sameLayoutAs": [
+        "15509",
+        "15660",
+        "15700",
+        "15960",
+        "16460",
+        "16790",
+        "18160",
+        "18260",
+        "18660",
+        "22837",
+        "28660",
+        "38260",
+        "45160",
+        "48160",
+        "48460",
+        "48860",
+        "48960",
+        "5136",
+        "5260",
+        "55160",
+        "5520",
+        "55360",
+        "5620",
+        "5630",
+        "5660",
+        "58160",
+        "58660",
+        "5960",
+        "6240",
+        "6521",
+        "6525",
+        "6526",
+        "6585",
+        "80509",
+        "8160",
+        "8215",
+        "8250",
+        "8460",
+        "85560",
+        "8620",
+        "8660",
+        "88560",
+        "8860",
+        "8920",
+        "95520",
+        "95915",
+        "Presta 94200",
+        "Presta 97180"
+      ],
+      "inches": {
+        "page": {
+          "w": 8.5,
+          "h": 11
+        },
+        "label": {
+          "w": 2.625,
+          "h": 1,
+          "cornerRadius": 0.1
+        },
+        "margin": {
+          "top": 0.5,
+          "left": 0.188
+        },
+        "pitch": {
+          "x": 2.75,
+          "y": 1
+        }
+      },
+      "millimetres": {
+        "page": {
+          "w": 215.9,
+          "h": 279.4
+        },
+        "label": {
+          "w": 66.675,
+          "h": 25.4,
+          "cornerRadius": 2.54
+        },
+        "margin": {
+          "top": 12.7,
+          "left": 4.762
+        },
+        "pitch": {
+          "x": 69.85,
+          "y": 25.4
+        }
+      },
+      "points": {
+        "page": {
+          "w": 612,
+          "h": 792
+        },
+        "label": {
+          "w": 189,
+          "h": 72,
+          "cornerRadius": 7.2
+        },
+        "margin": {
+          "top": 36,
+          "left": 13.5
+        },
+        "pitch": {
+          "x": 198,
+          "y": 72
+        }
+      }
+    },
+    {
+      "id": "avery-8160",
+      "code": "8160",
+      "title": "Address labels, 1\" × 2-5/8\", 30 per sheet (inkjet)",
+      "paper": "US Letter (8.5\" × 11\")",
+      "source": "[AVERY-PDF] avery.com/templates/8160 links the same PDF (U-0087-01) as 5160",
+      "columns": 3,
+      "rows": 10,
+      "perSheet": 30,
+      "nativeUnit": "in",
+      "sameLayoutAs": [
+        "15509",
+        "15660",
+        "15700",
+        "15960",
+        "16460",
+        "16790",
+        "18160",
+        "18260",
+        "18660",
+        "22837",
+        "28660",
+        "38260",
+        "45160",
+        "48160",
+        "48460",
+        "48860",
+        "48960",
+        "5136",
+        "5260",
+        "55160",
+        "5520",
+        "55360",
+        "5620",
+        "5630",
+        "5660",
+        "58160",
+        "58660",
+        "5960",
+        "6240",
+        "6521",
+        "6525",
+        "6526",
+        "6585",
+        "80509",
+        "8160",
+        "8215",
+        "8250",
+        "8460",
+        "85560",
+        "8620",
+        "8660",
+        "88560",
+        "8860",
+        "8920",
+        "95520",
+        "95915",
+        "Presta 94200",
+        "Presta 97180"
+      ],
+      "inches": {
+        "page": {
+          "w": 8.5,
+          "h": 11
+        },
+        "label": {
+          "w": 2.625,
+          "h": 1,
+          "cornerRadius": 0.1
+        },
+        "margin": {
+          "top": 0.5,
+          "left": 0.188
+        },
+        "pitch": {
+          "x": 2.75,
+          "y": 1
+        }
+      },
+      "millimetres": {
+        "page": {
+          "w": 215.9,
+          "h": 279.4
+        },
+        "label": {
+          "w": 66.675,
+          "h": 25.4,
+          "cornerRadius": 2.54
+        },
+        "margin": {
+          "top": 12.7,
+          "left": 4.762
+        },
+        "pitch": {
+          "x": 69.85,
+          "y": 25.4
+        }
+      },
+      "points": {
+        "page": {
+          "w": 612,
+          "h": 792
+        },
+        "label": {
+          "w": 189,
+          "h": 72,
+          "cornerRadius": 7.2
+        },
+        "margin": {
+          "top": 36,
+          "left": 13.5
+        },
+        "pitch": {
+          "x": 198,
+          "y": 72
+        }
+      }
+    },
+    {
+      "id": "avery-18160",
+      "code": "18160",
+      "title": "Address labels, 1\" × 2-5/8\", 30 per sheet",
+      "paper": "US Letter (8.5\" × 11\")",
+      "source": "[AVERY-PDF] avery.com/templates/18160 links the same PDF (U-0087-01) as 5160",
+      "columns": 3,
+      "rows": 10,
+      "perSheet": 30,
+      "nativeUnit": "in",
+      "sameLayoutAs": [
+        "15509",
+        "15660",
+        "15700",
+        "15960",
+        "16460",
+        "16790",
+        "18160",
+        "18260",
+        "18660",
+        "22837",
+        "28660",
+        "38260",
+        "45160",
+        "48160",
+        "48460",
+        "48860",
+        "48960",
+        "5136",
+        "5260",
+        "55160",
+        "5520",
+        "55360",
+        "5620",
+        "5630",
+        "5660",
+        "58160",
+        "58660",
+        "5960",
+        "6240",
+        "6521",
+        "6525",
+        "6526",
+        "6585",
+        "80509",
+        "8160",
+        "8215",
+        "8250",
+        "8460",
+        "85560",
+        "8620",
+        "8660",
+        "88560",
+        "8860",
+        "8920",
+        "95520",
+        "95915",
+        "Presta 94200",
+        "Presta 97180"
+      ],
+      "inches": {
+        "page": {
+          "w": 8.5,
+          "h": 11
+        },
+        "label": {
+          "w": 2.625,
+          "h": 1,
+          "cornerRadius": 0.1
+        },
+        "margin": {
+          "top": 0.5,
+          "left": 0.188
+        },
+        "pitch": {
+          "x": 2.75,
+          "y": 1
+        }
+      },
+      "millimetres": {
+        "page": {
+          "w": 215.9,
+          "h": 279.4
+        },
+        "label": {
+          "w": 66.675,
+          "h": 25.4,
+          "cornerRadius": 2.54
+        },
+        "margin": {
+          "top": 12.7,
+          "left": 4.762
+        },
+        "pitch": {
+          "x": 69.85,
+          "y": 25.4
+        }
+      },
+      "points": {
+        "page": {
+          "w": 612,
+          "h": 792
+        },
+        "label": {
+          "w": 189,
+          "h": 72,
+          "cornerRadius": 7.2
+        },
+        "margin": {
+          "top": 36,
+          "left": 13.5
+        },
+        "pitch": {
+          "x": 198,
+          "y": 72
+        }
+      }
+    },
+    {
+      "id": "avery-94200",
+      "code": "94200",
+      "title": "Rectangle labels, 1\" × 2-5/8\", 30 per sheet",
+      "paper": "US Letter (8.5\" × 11\")",
+      "source": "[AVERY-PDF] avery.com/templates/94200 links the same PDF (U-0087-01) as 5160",
+      "columns": 3,
+      "rows": 10,
+      "perSheet": 30,
+      "nativeUnit": "in",
+      "sameLayoutAs": [
+        "15509",
+        "15660",
+        "15700",
+        "15960",
+        "16460",
+        "16790",
+        "18160",
+        "18260",
+        "18660",
+        "22837",
+        "28660",
+        "38260",
+        "45160",
+        "48160",
+        "48460",
+        "48860",
+        "48960",
+        "5136",
+        "5260",
+        "55160",
+        "5520",
+        "55360",
+        "5620",
+        "5630",
+        "5660",
+        "58160",
+        "58660",
+        "5960",
+        "6240",
+        "6521",
+        "6525",
+        "6526",
+        "6585",
+        "80509",
+        "8160",
+        "8215",
+        "8250",
+        "8460",
+        "85560",
+        "8620",
+        "8660",
+        "88560",
+        "8860",
+        "8920",
+        "95520",
+        "95915",
+        "Presta 94200",
+        "Presta 97180"
+      ],
+      "inches": {
+        "page": {
+          "w": 8.5,
+          "h": 11
+        },
+        "label": {
+          "w": 2.625,
+          "h": 1,
+          "cornerRadius": 0.1
+        },
+        "margin": {
+          "top": 0.5,
+          "left": 0.188
+        },
+        "pitch": {
+          "x": 2.75,
+          "y": 1
+        }
+      },
+      "millimetres": {
+        "page": {
+          "w": 215.9,
+          "h": 279.4
+        },
+        "label": {
+          "w": 66.675,
+          "h": 25.4,
+          "cornerRadius": 2.54
+        },
+        "margin": {
+          "top": 12.7,
+          "left": 4.762
+        },
+        "pitch": {
+          "x": 69.85,
+          "y": 25.4
+        }
+      },
+      "points": {
+        "page": {
+          "w": 612,
+          "h": 792
+        },
+        "label": {
+          "w": 189,
+          "h": 72,
+          "cornerRadius": 7.2
+        },
+        "margin": {
+          "top": 36,
+          "left": 13.5
+        },
+        "pitch": {
+          "x": 198,
+          "y": 72
+        }
+      }
+    },
+    {
+      "id": "avery-5161",
+      "code": "5161",
+      "title": "Address labels, 1\" × 4\", 20 per sheet",
+      "paper": "US Letter (8.5\" × 11\")",
+      "source": "[AVERY-PDF] U-0088-01.pdf",
+      "columns": 2,
+      "rows": 10,
+      "perSheet": 20,
+      "nativeUnit": "in",
+      "sameLayoutAs": [
+        "5261",
+        "5909",
+        "5961",
+        "8161",
+        "8461",
+        "Presta 36450–36454",
+        "Presta 36509–36513",
+        "Presta 36549–36553",
+        "Presta 94202",
+        "Presta 97182"
+      ],
+      "inches": {
+        "page": {
+          "w": 8.5,
+          "h": 11
+        },
+        "label": {
+          "w": 4,
+          "h": 1,
+          "cornerRadius": 0.1
+        },
+        "margin": {
+          "top": 0.5,
+          "left": 0.167
+        },
+        "pitch": {
+          "x": 4.188,
+          "y": 1
+        }
+      },
+      "millimetres": {
+        "page": {
+          "w": 215.9,
+          "h": 279.4
+        },
+        "label": {
+          "w": 101.6,
+          "h": 25.4,
+          "cornerRadius": 2.54
+        },
+        "margin": {
+          "top": 12.7,
+          "left": 4.234
+        },
+        "pitch": {
+          "x": 106.38,
+          "y": 25.4
+        }
+      },
+      "points": {
+        "page": {
+          "w": 612,
+          "h": 792
+        },
+        "label": {
+          "w": 288,
+          "h": 72,
+          "cornerRadius": 7.2
+        },
+        "margin": {
+          "top": 36,
+          "left": 12.002
+        },
+        "pitch": {
+          "x": 301.55,
+          "y": 72
+        }
+      }
+    },
+    {
+      "id": "avery-5162",
+      "code": "5162",
+      "title": "Address labels, 1-1/3\" × 4\", 14 per sheet",
+      "paper": "US Letter (8.5\" × 11\")",
+      "source": "[AVERY-PDF] U-0089-01.pdf",
+      "columns": 2,
+      "rows": 7,
+      "perSheet": 14,
+      "nativeUnit": "in",
+      "sameLayoutAs": [
+        "18262",
+        "48462",
+        "5262",
+        "5522",
+        "5962",
+        "6445",
+        "6455",
+        "8162",
+        "8462",
+        "95522",
+        "Presta 94206"
+      ],
+      "inches": {
+        "page": {
+          "w": 8.5,
+          "h": 11
+        },
+        "label": {
+          "w": 4,
+          "h": 1.333,
+          "cornerRadius": 0.1
+        },
+        "margin": {
+          "top": 0.833,
+          "left": 0.156
+        },
+        "pitch": {
+          "x": 4.188,
+          "y": 1.333
+        }
+      },
+      "millimetres": {
+        "page": {
+          "w": 215.9,
+          "h": 279.4
+        },
+        "label": {
+          "w": 101.6,
+          "h": 33.866,
+          "cornerRadius": 2.54
+        },
+        "margin": {
+          "top": 21.148,
+          "left": 3.952
+        },
+        "pitch": {
+          "x": 106.363,
+          "y": 33.866
+        }
+      },
+      "points": {
+        "page": {
+          "w": 612,
+          "h": 792
+        },
+        "label": {
+          "w": 288,
+          "h": 95.998,
+          "cornerRadius": 7.2
+        },
+        "margin": {
+          "top": 59.947,
+          "left": 11.203
+        },
+        "pitch": {
+          "x": 301.5,
+          "y": 95.998
+        }
+      }
+    },
+    {
+      "id": "avery-5163",
+      "code": "5163",
+      "title": "Shipping labels, 2\" × 4\", 10 per sheet",
+      "paper": "US Letter (8.5\" × 11\")",
+      "source": "[AVERY-PDF] U-0090-01.pdf",
+      "columns": 2,
+      "rows": 5,
+      "perSheet": 10,
+      "nativeUnit": "in",
+      "sameLayoutAs": [
+        "15513",
+        "15702",
+        "16791",
+        "18163",
+        "18863",
+        "48163",
+        "48263",
+        "48363",
+        "48807",
+        "48863",
+        "5137",
+        "5263",
+        "55163",
+        "5523",
+        "55463",
+        "5613",
+        "58163",
+        "5963",
+        "6427",
+        "6527",
+        "6528",
+        "8163",
+        "8253",
+        "8363",
+        "8463",
+        "85563",
+        "8923",
+        "95523",
+        "95910",
+        "95945"
+      ],
+      "inches": {
+        "page": {
+          "w": 8.5,
+          "h": 11
+        },
+        "label": {
+          "w": 4,
+          "h": 2,
+          "cornerRadius": 0.2
+        },
+        "margin": {
+          "top": 0.5,
+          "left": 0.156
+        },
+        "pitch": {
+          "x": 4.188,
+          "y": 2
+        }
+      },
+      "millimetres": {
+        "page": {
+          "w": 215.9,
+          "h": 279.4
+        },
+        "label": {
+          "w": 101.6,
+          "h": 50.8,
+          "cornerRadius": 5.08
+        },
+        "margin": {
+          "top": 12.7,
+          "left": 3.952
+        },
+        "pitch": {
+          "x": 106.38,
+          "y": 50.8
+        }
+      },
+      "points": {
+        "page": {
+          "w": 612,
+          "h": 792
+        },
+        "label": {
+          "w": 288,
+          "h": 144,
+          "cornerRadius": 14.4
+        },
+        "margin": {
+          "top": 36,
+          "left": 11.203
+        },
+        "pitch": {
+          "x": 301.55,
+          "y": 144
+        }
+      }
+    },
+    {
+      "id": "avery-5164",
+      "code": "5164",
+      "title": "Shipping labels, 3-1/3\" × 4\", 6 per sheet",
+      "paper": "US Letter (8.5\" × 11\")",
+      "source": "[AVERY-PDF] U-0091-01.pdf",
+      "columns": 2,
+      "rows": 3,
+      "perSheet": 6,
+      "nativeUnit": "in",
+      "sameLayoutAs": [
+        "15264",
+        "32134",
+        "48464",
+        "48864",
+        "5264",
+        "55164",
+        "5524",
+        "55464",
+        "58164",
+        "6436",
+        "8164",
+        "8254",
+        "8464",
+        "8564",
+        "95905",
+        "95940"
+      ],
+      "inches": {
+        "page": {
+          "w": 8.5,
+          "h": 11
+        },
+        "label": {
+          "w": 4,
+          "h": 3.333,
+          "cornerRadius": 0.19
+        },
+        "margin": {
+          "top": 0.5,
+          "left": 0.156
+        },
+        "pitch": {
+          "x": 4.188,
+          "y": 3.333
+        }
+      },
+      "millimetres": {
+        "page": {
+          "w": 215.9,
+          "h": 279.4
+        },
+        "label": {
+          "w": 101.6,
+          "h": 84.666,
+          "cornerRadius": 4.826
+        },
+        "margin": {
+          "top": 12.7,
+          "left": 3.952
+        },
+        "pitch": {
+          "x": 106.38,
+          "y": 84.666
+        }
+      },
+      "points": {
+        "page": {
+          "w": 612,
+          "h": 792
+        },
+        "label": {
+          "w": 288,
+          "h": 239.998,
+          "cornerRadius": 13.68
+        },
+        "margin": {
+          "top": 36,
+          "left": 11.203
+        },
+        "pitch": {
+          "x": 301.55,
+          "y": 239.998
+        }
+      }
+    },
+    {
+      "id": "avery-5165",
+      "code": "5165",
+      "title": "Full-sheet labels, 8-1/2\" × 11\", 1 per sheet",
+      "paper": "US Letter (8.5\" × 11\")",
+      "source": "[AVERY-PDF] U-0092-01.pdf",
+      "columns": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "nativeUnit": "in",
+      "sameLayoutAs": [
+        "15265",
+        "15665",
+        "18665",
+        "22512",
+        "48809",
+        "5265",
+        "5353",
+        "64506",
+        "8165",
+        "8255",
+        "8465",
+        "8665",
+        "95920"
+      ],
+      "inches": {
+        "page": {
+          "w": 8.5,
+          "h": 11
+        },
+        "label": {
+          "w": 8.5,
+          "h": 11,
+          "cornerRadius": 0
+        },
+        "margin": {
+          "top": 0,
+          "left": 0
+        },
+        "pitch": {
+          "x": 8.5,
+          "y": 11
+        }
+      },
+      "millimetres": {
+        "page": {
+          "w": 215.9,
+          "h": 279.4
+        },
+        "label": {
+          "w": 215.9,
+          "h": 279.4,
+          "cornerRadius": 0
+        },
+        "margin": {
+          "top": 0,
+          "left": 0
+        },
+        "pitch": {
+          "x": 215.9,
+          "y": 279.4
+        }
+      },
+      "points": {
+        "page": {
+          "w": 612,
+          "h": 792
+        },
+        "label": {
+          "w": 612,
+          "h": 792,
+          "cornerRadius": 0
+        },
+        "margin": {
+          "top": 0,
+          "left": 0
+        },
+        "pitch": {
+          "x": 612,
+          "y": 792
+        }
+      }
+    },
+    {
+      "id": "avery-5167",
+      "code": "5167",
+      "title": "Return address labels, 1/2\" × 1-3/4\", 80 per sheet",
+      "paper": "US Letter (8.5\" × 11\")",
+      "source": "[AVERY-PDF] U-0093-01.pdf",
+      "columns": 4,
+      "rows": 20,
+      "perSheet": 80,
+      "nativeUnit": "in",
+      "sameLayoutAs": [
+        "15667",
+        "18167",
+        "18667",
+        "22892",
+        "48267",
+        "48467",
+        "48867",
+        "5139",
+        "5267",
+        "5667",
+        "5967",
+        "64507",
+        "8167",
+        "8667",
+        "8867",
+        "8927",
+        "95667",
+        "Presta 36445–36449",
+        "Presta 36504–36508",
+        "Presta 36544–36548",
+        "Presta 94203"
+      ],
+      "inches": {
+        "page": {
+          "w": 8.5,
+          "h": 11
+        },
+        "label": {
+          "w": 1.75,
+          "h": 0.5,
+          "cornerRadius": 0.05
+        },
+        "margin": {
+          "top": 0.5,
+          "left": 0.3
+        },
+        "pitch": {
+          "x": 2.05,
+          "y": 0.5
+        }
+      },
+      "millimetres": {
+        "page": {
+          "w": 215.9,
+          "h": 279.4
+        },
+        "label": {
+          "w": 44.45,
+          "h": 12.7,
+          "cornerRadius": 1.27
+        },
+        "margin": {
+          "top": 12.7,
+          "left": 7.62
+        },
+        "pitch": {
+          "x": 52.07,
+          "y": 12.7
+        }
+      },
+      "points": {
+        "page": {
+          "w": 612,
+          "h": 792
+        },
+        "label": {
+          "w": 126,
+          "h": 36,
+          "cornerRadius": 3.6
+        },
+        "margin": {
+          "top": 36,
+          "left": 21.6
+        },
+        "pitch": {
+          "x": 147.6,
+          "y": 36
+        }
+      }
+    },
+    {
+      "id": "avery-5195",
+      "code": "5195",
+      "title": "Return address labels, 2/3\" × 1-3/4\", 60 per sheet",
+      "paper": "US Letter (8.5\" × 11\")",
+      "source": "[AVERY-PDF] U-0363-01.pdf",
+      "columns": 4,
+      "rows": 15,
+      "perSheet": 60,
+      "nativeUnit": "in",
+      "sameLayoutAs": [
+        "15695",
+        "18195",
+        "18294",
+        "18695",
+        "48806",
+        "5155",
+        "6430",
+        "6520",
+        "6523",
+        "6524",
+        "8195",
+        "88695",
+        "Presta 97177"
+      ],
+      "inches": {
+        "page": {
+          "w": 8.5,
+          "h": 11
+        },
+        "label": {
+          "w": 1.75,
+          "h": 0.66,
+          "cornerRadius": 0.094
+        },
+        "margin": {
+          "top": 0.55,
+          "left": 0.3
+        },
+        "pitch": {
+          "x": 2.05,
+          "y": 0.66
+        }
+      },
+      "millimetres": {
+        "page": {
+          "w": 215.9,
+          "h": 279.4
+        },
+        "label": {
+          "w": 44.45,
+          "h": 16.764,
+          "cornerRadius": 2.388
+        },
+        "margin": {
+          "top": 13.97,
+          "left": 7.62
+        },
+        "pitch": {
+          "x": 52.07,
+          "y": 16.764
+        }
+      },
+      "points": {
+        "page": {
+          "w": 612,
+          "h": 792
+        },
+        "label": {
+          "w": 126,
+          "h": 47.52,
+          "cornerRadius": 6.768
+        },
+        "margin": {
+          "top": 39.6,
+          "left": 21.6
+        },
+        "pitch": {
+          "x": 147.6,
+          "y": 47.52
+        }
+      }
+    },
+    {
+      "id": "avery-22805",
+      "code": "22805",
+      "title": "Square labels, 1-1/2\" × 1-1/2\", 24 per sheet",
+      "paper": "US Letter (8.5\" × 11\")",
+      "source": "[AVERY-PDF] U-0430-01.pdf",
+      "columns": 4,
+      "rows": 6,
+      "perSheet": 24,
+      "nativeUnit": "in",
+      "sameLayoutAs": [],
+      "inches": {
+        "page": {
+          "w": 8.5,
+          "h": 11
+        },
+        "label": {
+          "w": 1.5,
+          "h": 1.5,
+          "cornerRadius": 0
+        },
+        "margin": {
+          "top": 0.5,
+          "left": 0.78
+        },
+        "pitch": {
+          "x": 1.813,
+          "y": 1.7
+        }
+      },
+      "millimetres": {
+        "page": {
+          "w": 215.9,
+          "h": 279.4
+        },
+        "label": {
+          "w": 38.1,
+          "h": 38.1,
+          "cornerRadius": 0
+        },
+        "margin": {
+          "top": 12.7,
+          "left": 19.809
+        },
+        "pitch": {
+          "x": 46.055,
+          "y": 43.18
+        }
+      },
+      "points": {
+        "page": {
+          "w": 612,
+          "h": 792
+        },
+        "label": {
+          "w": 108,
+          "h": 108,
+          "cornerRadius": 0
+        },
+        "margin": {
+          "top": 36,
+          "left": 56.153
+        },
+        "pitch": {
+          "x": 130.55,
+          "y": 122.4
+        }
+      }
+    },
+    {
+      "id": "avery-l7160",
+      "code": "L7160",
+      "title": "Address labels, 63.5 × 38.1 mm, 21 per sheet (A4)",
+      "paper": "A4 (210 × 297 mm)",
+      "source": "[LP] LP21/63 template information; [GLABELS] avery-iso-templates.xml",
+      "columns": 3,
+      "rows": 7,
+      "perSheet": 21,
+      "nativeUnit": "mm",
+      "sameLayoutAs": [
+        "J8160 and other 21-per-sheet 63.5 × 38.1 mm A4 sheets"
+      ],
+      "inches": {
+        "page": {
+          "w": 8.268,
+          "h": 11.693
+        },
+        "label": {
+          "w": 2.5,
+          "h": 1.5,
+          "cornerRadius": 0.069
+        },
+        "margin": {
+          "top": 0.596,
+          "left": 0.285
+        },
+        "pitch": {
+          "x": 2.598,
+          "y": 1.5
+        }
+      },
+      "millimetres": {
+        "page": {
+          "w": 210,
+          "h": 297
+        },
+        "label": {
+          "w": 63.5,
+          "h": 38.1,
+          "cornerRadius": 1.76
+        },
+        "margin": {
+          "top": 15.15,
+          "left": 7.25
+        },
+        "pitch": {
+          "x": 66,
+          "y": 38.1
+        }
+      },
+      "points": {
+        "page": {
+          "w": 595.276,
+          "h": 841.89
+        },
+        "label": {
+          "w": 180,
+          "h": 108,
+          "cornerRadius": 4.989
+        },
+        "margin": {
+          "top": 42.945,
+          "left": 20.551
+        },
+        "pitch": {
+          "x": 187.087,
+          "y": 108
+        }
+      }
+    },
+    {
+      "id": "avery-l7163",
+      "code": "L7163",
+      "title": "Address labels, 99.1 × 38.1 mm, 14 per sheet (A4)",
+      "paper": "A4 (210 × 297 mm)",
+      "source": "[LP] LP14/99 template information; [GLABELS] avery-iso-templates.xml",
+      "columns": 2,
+      "rows": 7,
+      "perSheet": 14,
+      "nativeUnit": "mm",
+      "sameLayoutAs": [
+        "J8163 and other 14-per-sheet 99.1 × 38.1 mm A4 sheets"
+      ],
+      "inches": {
+        "page": {
+          "w": 8.268,
+          "h": 11.693
+        },
+        "label": {
+          "w": 3.902,
+          "h": 1.5,
+          "cornerRadius": 0.069
+        },
+        "margin": {
+          "top": 0.596,
+          "left": 0.183
+        },
+        "pitch": {
+          "x": 4,
+          "y": 1.5
+        }
+      },
+      "millimetres": {
+        "page": {
+          "w": 210,
+          "h": 297
+        },
+        "label": {
+          "w": 99.1,
+          "h": 38.1,
+          "cornerRadius": 1.76
+        },
+        "margin": {
+          "top": 15.15,
+          "left": 4.65
+        },
+        "pitch": {
+          "x": 101.6,
+          "y": 38.1
+        }
+      },
+      "points": {
+        "page": {
+          "w": 595.276,
+          "h": 841.89
+        },
+        "label": {
+          "w": 280.913,
+          "h": 108,
+          "cornerRadius": 4.989
+        },
+        "margin": {
+          "top": 42.945,
+          "left": 13.181
+        },
+        "pitch": {
+          "x": 288,
+          "y": 108
+        }
+      }
+    },
+    {
+      "id": "avery-l7651",
+      "code": "L7651",
+      "title": "Mini labels, 38.1 × 21.2 mm, 65 per sheet (A4)",
+      "paper": "A4 (210 × 297 mm)",
+      "source": "[LP] LP65/38 template information; [GLABELS] avery-iso-templates.xml",
+      "columns": 5,
+      "rows": 13,
+      "perSheet": 65,
+      "nativeUnit": "mm",
+      "sameLayoutAs": [
+        "J8651",
+        "L7551 and other 65-per-sheet 38.1 × 21.2 mm A4 sheets"
+      ],
+      "inches": {
+        "page": {
+          "w": 8.268,
+          "h": 11.693
+        },
+        "label": {
+          "w": 1.5,
+          "h": 0.835,
+          "cornerRadius": 0.069
+        },
+        "margin": {
+          "top": 0.421,
+          "left": 0.187
+        },
+        "pitch": {
+          "x": 1.598,
+          "y": 0.835
+        }
+      },
+      "millimetres": {
+        "page": {
+          "w": 210,
+          "h": 297
+        },
+        "label": {
+          "w": 38.1,
+          "h": 21.2,
+          "cornerRadius": 1.76
+        },
+        "margin": {
+          "top": 10.7,
+          "left": 4.75
+        },
+        "pitch": {
+          "x": 40.6,
+          "y": 21.2
+        }
+      },
+      "points": {
+        "page": {
+          "w": 595.276,
+          "h": 841.89
+        },
+        "label": {
+          "w": 108,
+          "h": 60.094,
+          "cornerRadius": 4.989
+        },
+        "margin": {
+          "top": 30.331,
+          "left": 13.465
+        },
+        "pitch": {
+          "x": 115.087,
+          "y": 60.094
+        }
+      }
+    }
+  ]
+}
